@@ -1,0 +1,19 @@
+# OS & system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cloudflare Wrangler
+.wrangler/
+
+# Raw uncropped source photography (optimized copies live in assets/)
+MOLF images/
+
+# Temporary & backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log
